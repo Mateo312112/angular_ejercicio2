@@ -1,0 +1,14 @@
+<div class="contenedor1">
+<h2 class="titulo">Lista De Tareas</h2>
+
+<app-task-input (tareaEmitida)="agregarTarea($event)"></app-task-input>
+
+<hr>
+
+<ul>
+  <li *ngFor="let tarea of tareas; let i = index">
+    {{ tarea }}
+    <button (click)="eliminarTarea(i)">X</button>
+  </li>
+</ul>
+</div>

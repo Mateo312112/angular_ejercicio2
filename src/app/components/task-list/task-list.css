@@ -1,0 +1,16 @@
+.contenedor1{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+.titulo{
+    font-size: 40px;
+
+}
+
+input{
+    font-weight: 500px;
+
+}
